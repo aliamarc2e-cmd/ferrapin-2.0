@@ -1,7 +1,7 @@
 <?php
-$titulo = 'Iniciar Sesión';
-require_once '../config/database.php';
-require_once '../includes/header.php';
+$titulo = 'Iniciar Sesion';
+require_once __DIR__ . '/../../backend/config/database.php';
+require_once __DIR__ . '/../includes/header.php';
 
 $error = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -23,13 +23,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             header('Location: ../index.php');
             exit;
         } else {
-            $error = 'Email o contraseña incorrectos.';
+            $error = 'Email o contrasena incorrectos.';
         }
     }
 }
 ?>
 
-<h2>Iniciar Sesión</h2>
+<h2>Iniciar Sesion</h2>
 <form method="POST" class="auth-form">
     <?php if ($error): ?>
         <div class="alert alert-error"><?php echo htmlspecialchars($error); ?></div>
@@ -39,11 +39,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <input type="email" name="email" id="email" required>
     </div>
     <div class="form-group">
-        <label for="password">Contraseña</label>
+        <label for="password">Contrasena</label>
         <input type="password" name="password" id="password" required minlength="6">
     </div>
-    <button type="submit" class="btn btn-submit">Iniciar Sesión</button>
-    <p class="form-footer">¿No tienes cuenta? <a href="register.php">Regístrate</a></p>
+    <button type="submit" class="btn btn-submit">Iniciar Sesion</button>
+    <p class="form-footer">No tienes cuenta? <a href="register.php">Registrate</a></p>
 </form>
 
-<?php require_once '../includes/footer.php'; ?>
+<?php require_once __DIR__ . '/../includes/footer.php'; ?>

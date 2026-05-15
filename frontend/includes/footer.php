@@ -3,14 +3,14 @@
     <div class="container footer-content">
         <div class="footer-section">
             <h3>Ferrapin 2.0</h3>
-            <p>Tu ferretería online de confianza. Productos de calidad al mejor precio.</p>
+            <p>Tu ferreteria online de confianza. Productos de calidad al mejor precio.</p>
         </div>
         <div class="footer-section">
-            <h4>Enlaces rápidos</h4>
+            <h4>Enlaces rapidos</h4>
             <ul>
-                <li><a href="products/catalog.php">Catálogo</a></li>
-                <li><a href="auth/register.php">Registro</a></li>
-                <li><a href="cart/cart.php">Carrito</a></li>
+                <li><a href="../frontend/pages/catalog.php">Catalogo</a></li>
+                <li><a href="../frontend/auth/register.php">Registro</a></li>
+                <li><a href="../frontend/pages/cart.php">Carrito</a></li>
             </ul>
         </div>
         <div class="footer-section">
@@ -24,6 +24,6 @@
     </div>
 </footer>
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="js/main.js"></script>
+<script src="../frontend/js/main.js"></script>
 </body>
 </html>
